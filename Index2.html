@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminario</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fdfdfd;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Barra de navegación */
+    nav {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      background: #ffffff;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #2c3e50;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #0077b6;
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px 40px; /* más espacio arriba por la barra */
+      background: #ffffff;
+    }
+
+    header img {
+      width: 100px;
+      height: auto;
+      margin-bottom: 15px;
+    }
+
+    header h1 {
+      font-size: 2.2em;
+      margin: 0;
+      color: #2c3e50;
+    }
+
+    header p {
+      margin-top: 10px;
+      font-size: 1.1em;
+      color: #555;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+    }
+
+    .galeria img {
+      width: 100%;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .clases {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .clases div {
+      flex: 1 1 300px;
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .ingreso {
+      background: #eef5f9;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .mensaje {
+      text-align: center;
+      background: #2c3e50;
+      color: white;
+      padding: 40px 20px;
+      margin-top: 40px;
+      border-radius: 10px 10px 0 0;
+    }
+
+    #contacto {
+      text-align: center;
+      margin-top: 20px;
+      padding: 20px;
+      background: #f2f6fa;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#imagenes">Imágenes</a>
+    <a href="#clases">Clases</a>
+    <a href="#ingreso">Ingreso</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Encabezado -->
+  <header id="inicio">
+    <img src="Logo.png" alt="Logo Seminario">
+    <h1>Carrera de Ciencias y Letras (CCLL)</h1>
+    <p>Un espacio de formación académica, espiritual, humano y pastoral, para crecer en conocimiento y fe.</p>
+  </header>
+
+  <!-- Galería -->
+  <section id="imagenes">
+    <h2>Imágenes de Nuestro Seminario</h2>
+    <div class="galeria">
+      <img src="img1.jpg" alt="Imagen 1">
+      <img src="img2.jpg" alt="Imagen 2">
+      <img src="img3.jpg" alt="Imagen 3">
+      <img src="img4.jpg" alt="Imagen 4">
+    </div>
+  </section>
+
+  <!-- Clases -->
+  <section id="clases">
+    <h2>Nuestras Clases</h2>
+    <div class="clases">
+      <div>
+        <h3>Clases del MINEDUC</h3>
+        <ul>
+          <li>Lengua y Literatura</li>
+          <li>Matemática</li>
+          <li>Ciencias Sociales</li>
+          <li>Inglés</li>
+          <li>Biología</li>
+          <li>Filosofía</li>
+          <li>Física</li>
+          <li>Educación Física</li>
+          <li>Gestión de Proyectos</li>
+          <li>Artes</li>
+        </ul>
+      </div>
+      <div>
+        <h3>Clases del Seminario</h3>
+        <ul>
+          <li>Iniciación Cristiana</li>
+          <li>Teología Pastoral</li>
+          <li>Griego</li>
+          <li>Latín</li>
+          <li>Liturgia</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ingreso -->
+  <section class="ingreso" id="ingreso">
+    <h2>Información para Ingresar</h2>
+    <p>
+      Para ser parte de nuestro seminario, los aspirantes deben cumplir con los siguientes requisitos:
+    </p>
+    <ul>
+      <li>Constancia de estudios anteriores.</li>
+      <li>Partida de nacimiento original.</li>
+      <li>Entrevista con el formador asignado.</li>
+      <li>Compromiso de vivir según los valores del Seminario.</li>
+    </ul>
+  </section>
+
+  <!-- Mensaje -->
+  <div class="mensaje">
+    <h2>¡Anímate a formar parte de nuestra familia!</h2>
+    <p>
+      Este es el lugar donde tu fe crece, tu mente se fortalece y tu corazón se abre al servicio de Dios.
+    </p>
+  </div>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><b>Teléfono:</b> (+502) 5876-<br>
+       <b>Email:</b> info@.com<br>
+       <b>Facebook:</b> /Seminario Menor FMM Angélico Melotto<br>
+       <b>Dirección sede central:</b> 9na calle 1-91 zona 3, Mixco.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Seminario Menor | Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
+
+
